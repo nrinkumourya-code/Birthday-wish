@@ -104,10 +104,10 @@ function updateCountdown() {
 
     if(difference <= 0) {
 
-        document.getElementById("days").innerHTML = "00";
-        document.getElementById("hours").innerHTML = "00";
-        document.getElementById("minutes").innerHTML = "00";
-        document.getElementById("seconds").innerHTML = "00";
+        document.getElementById("days").innerHTML = "28";
+        document.getElementById("hours").innerHTML = "15";
+        document.getElementById("minutes").innerHTML = "13";
+        document.getElementById("seconds").innerHTML = "20";
 
         document.getElementById("countdownMessage").innerHTML =
             "It's your special day! Happy Birthday Suhani! ❤️";
