@@ -5,7 +5,7 @@ let envelopeOpened = false;
 
 // CHANGE BIRTHDAY DATE HERE
 // Format: YYYY-MM-DDTHH:MM:SS
-const birthdayDate = new Date("2027-01-04T00:00:00");
+const birthdayDate = new Date("2027-01-04T10:00:00");
 
 // MUSIC
 
